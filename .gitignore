@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+venv_soccer/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+streamlit.log
+
+# Output files
+*.mp4
+*.avi
+*.mov
+output_video.mp4
+processed_video.mp4
+test_output/
+
+# YOLO weights (large files)
+*.pt
+!yolov8n.pt  # Keep only the small model
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Data files
+*.csv
+*.json
+*.xlsx
+
+# Jupyter
+.ipynb_checkpoints
